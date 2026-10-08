@@ -1,0 +1,41 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.test-data/
+coverage/
+*.tsbuildinfo
+backups/
+next-env.d.ts
+
+# 本地工具配置与运行产物
+.DS_Store
+.qoder/
+.idea/
+.vscode/
+*.log
+.npmrc
+.netrc
+
+# 本地数据、数据库与下载内容；SQL 迁移仍可提交
+/data/
+/storage/
+/downloads/
+/uploads/
+/pgdata/
+.pgdata/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.dump
+*.backup
+*.sql.gz
+
+# 私钥与本地凭证
+*.pem
+*.key
+*.p12
+*.pfx
